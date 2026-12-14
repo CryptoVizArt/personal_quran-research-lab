@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "date": "2026-12-14",
   "text": {
     "uthmani": {
@@ -37,9 +37,14 @@
       "manifest": "data/raw/qac/manifest.json"
     },
     "masaq": {
-      "status": "source_verified_download_pending",
+      "status": "official_version_and_license_verified_bytes_unavailable",
       "doi": "10.17632/9yvrzxktmr.6",
-      "license": "CC BY-NC 3.0"
+      "license": "CC BY-NC 3.0",
+      "publisher_reported_counts": {
+        "morphemes": 131930,
+        "syntactic_functions": 123565,
+        "words": 77408
+      }
     }
   },
   "historical": {
@@ -58,7 +63,7 @@
       "uncertainty": "historical reconstruction, not verse chronology"
     },
     "corpus_coranicum": {
-      "status": "variant_module_committed_readback_matches_source_other_modules_pending",
+      "status": "variants_archived_plus_two_pilot_files_remaining_modules_pending",
       "license": "CC BY-SA 4.0",
       "files": 3,
       "parts": 29,
@@ -67,10 +72,34 @@
     }
   },
   "exegesis": {
-    "status": "source_registry_only"
+    "status": "tabari_pinned_edition_header_verified_full_text_pending"
   },
   "comparative": {
-    "status": "source_registry_only"
+    "status": "one_early_poetry_pilot_archived_bukhari_header_verified",
+    "pilot_count": 1
   },
-  "study_count": 0
+  "study_count": 0,
+  "integration": {
+    "status": "committed_readback_qc_passed",
+    "file": "data/processed/verse_foundation_index.csv",
+    "verse_ids": 6236,
+    "totals": {
+      "qac_word_ids": 77429,
+      "qac_segment_count": 128219,
+      "qac_root_annotated_segments": 49968,
+      "qac_lemma_annotated_segments": 74608
+    },
+    "git_blob": "15be65b93d601269ca9424c110f2d37f119cbd64"
+  },
+  "quality": {
+    "status": "partial",
+    "local_python_execution": false,
+    "primary_publisher_byte_check": false,
+    "tei_schema_validation": false
+  },
+  "dashboard": {
+    "status": "static_html_committed",
+    "path": "dashboard/index.html",
+    "github_pages_deployment_verified": false
+  }
 }

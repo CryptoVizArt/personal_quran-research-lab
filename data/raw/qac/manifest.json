@@ -1,0 +1,77 @@
+{
+  "source": "https://corpus.quran.com/download/default.jsp",
+  "mirror": "https://github.com/bnjasim/quranic-corpus/blob/master/quranic-corpus-morphology-0.4.txt",
+  "version": "0.4",
+  "original_git_blob_sha1": "b91cec6e95d5e0306550b4aedacc7380dc71152a",
+  "license": "GPL; embedded notice and verbatim-only conditions retained in full reconstruction",
+  "parts": [
+    {
+      "path": "part-001.txt",
+      "git_blob_sha1": "0ac6a64622223cf086f205ea74173c9b59914e2a"
+    },
+    {
+      "path": "part-002.txt",
+      "git_blob_sha1": "3f600620110e43e764961d0fa9a186b7862f921a"
+    },
+    {
+      "path": "part-003.txt",
+      "git_blob_sha1": "f9455ff34b33a605e61e01a5db36fe8b2ede41dd"
+    },
+    {
+      "path": "part-004.txt",
+      "git_blob_sha1": "212a4b4e2dc1c457987c4be062392ccfb52ba716"
+    },
+    {
+      "path": "part-005.txt",
+      "git_blob_sha1": "bcf91e11d59572dba53fc90a42b3dc620315f5e2"
+    },
+    {
+      "path": "part-006.txt",
+      "git_blob_sha1": "954811c10f30bd2eab533d64888dca532a9ed307"
+    },
+    {
+      "path": "part-007.txt",
+      "git_blob_sha1": "0808fde584ef7c76d6d4fe549f0bbd264dbbe648"
+    },
+    {
+      "path": "part-008.txt",
+      "git_blob_sha1": "6d41703947d266bb6aaaf7c833625a4162d8c067"
+    },
+    {
+      "path": "part-009.txt",
+      "git_blob_sha1": "52e3b1dfebf93257f058f143056335fbdec78162"
+    },
+    {
+      "path": "part-010.txt",
+      "git_blob_sha1": "f3643480f88f3d4ca371485031f9f05a9088ad94"
+    },
+    {
+      "path": "part-011.txt",
+      "git_blob_sha1": "83d3ad53e06f9a3ba40ece8269c43e75991447ad"
+    },
+    {
+      "path": "part-012.txt",
+      "git_blob_sha1": "419dea6fd1a0dd5344a44bd76eb42120f4e018e3"
+    },
+    {
+      "path": "part-013.txt",
+      "git_blob_sha1": "5c2ac2b23c8f456ff558cb2af549552456f457eb"
+    },
+    {
+      "path": "part-014.txt",
+      "git_blob_sha1": "c1d54b5cfa858d07be55330ab72f75758b3ead15"
+    },
+    {
+      "path": "part-015.txt",
+      "git_blob_sha1": "ab91f2e226d22ffc7ac1731176a1c28961b42838"
+    },
+    {
+      "path": "part-016.txt",
+      "git_blob_sha1": "7b52d3850ae7becc7f8f7d260a70ef72e0a15018"
+    },
+    {
+      "path": "part-017.txt",
+      "git_blob_sha1": "56a606622c6a1bc4aedc4228e1a4df5ca06cb3f3"
+    }
+  ]
+}

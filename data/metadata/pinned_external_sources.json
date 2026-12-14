@@ -1,0 +1,59 @@
+[
+  {
+    "id": "cc-tei",
+    "repository": "telota/corpus-coranicum-tei",
+    "commit": "57cb2b7be321ecfba100cb5f7988974f47864a14",
+    "kind": "git_tree",
+    "license": "CC BY-SA 4.0",
+    "status": "variant module and two pilots archived; full tree pending",
+    "citation": "Corpus Coranicum Project, ed. Michael Marx, BBAW, 2024"
+  },
+  {
+    "id": "tabari",
+    "repository": "OpenITI/0325AH",
+    "commit": "515c48147f3da852f6c2a0a8edc3f703a206a335",
+    "path": "data/0310Tabari/0310Tabari.JamicBayan/0310Tabari.JamicBayan.JK000164-ara1",
+    "blob": "b6e75276e484314a87d4a3fc59879f3a8112c453",
+    "kind": "file",
+    "license": "CC BY-NC-SA 4.0",
+    "status": "edition header verified, full text pending",
+    "stratum": "exegesis",
+    "caution": "Digital edition has incomplete bibliographic metadata; not yet mapped to ayahs."
+  },
+  {
+    "id": "bukhari",
+    "repository": "OpenITI/0275AH",
+    "commit": "bcd338b0a4d98cfda90ff189320ddc4142e0f992",
+    "path": "data/0256Bukhari/0256Bukhari.Sahih/0256Bukhari.Sahih.JK000110-ara1.completed",
+    "blob": "945cd388b14ad8235e429bf66369a84847e56e0c",
+    "kind": "file",
+    "license": "CC BY-NC-SA 4.0",
+    "status": "edition header verified, full text pending",
+    "stratum": "hadith",
+    "caution": "Compilation date does not establish date of every utterance; Quran quotations may leak."
+  },
+  {
+    "id": "hassan",
+    "repository": "OpenITI/0075AH",
+    "commit": "ba810c555e6ff6fe44ebaa5534e72379eaf9bc40",
+    "path": "data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.JK007534-ara1",
+    "blob": "7a7230c167ed12df5fab80bea5605d73f7763836",
+    "kind": "file",
+    "license": "CC BY-NC-SA 4.0",
+    "status": "complete pilot file archived",
+    "stratum": "early Arabic poetry",
+    "caution": "Attributed collection with transmission/date uncertainty; not a pre-Islamic-only control."
+  },
+  {
+    "id": "masaq-v6",
+    "kind": "manual_publisher",
+    "url": "https://data.mendeley.com/datasets/9yvrzxktmr/6",
+    "doi": "10.17632/9yvrzxktmr.6",
+    "license": "CC BY-NC 3.0",
+    "status": "publisher verified; file bytes unavailable",
+    "reported_morphemes": 131930,
+    "reported_syntactic_functions": 123565,
+    "reported_words": 77408,
+    "caution": "Counts reported by authors in https://pmc.ncbi.nlm.nih.gov/articles/PMC11741905/; not measured by lab."
+  }
+]

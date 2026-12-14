@@ -1,0 +1,11 @@
+{
+  "method": "Pinned upstream allvariants XML blob matches archive manifest; extract variant item and explicitly numbered w references using regex, not XML schema validation. Counts are catalogue entries, not distinct readings or manuscript attestations.",
+  "source_blob": "4f72ff017a4a84e3c21af3495a25e58915734ff7",
+  "items": 18000,
+  "duplicate_item_ids": 0,
+  "word_reference_occurrences": 34172,
+  "items_without_valid_reference": 10,
+  "out_of_index_word_references": 8,
+  "verses_with_entries": 3492,
+  "total_verse_ids": 6236
+}

@@ -1,0 +1,4002 @@
+        <item xml:id="variant_18008">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="043:051:007">ʾa-laisa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:008">lī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:009">mulku
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:010">miṣra
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:011">wa-hāḏihi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:012">l-ʾanhāru
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:013">taǧrī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:014">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:015">taḥtī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:016">ʾa-fa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:051:017">tubṣirūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18009">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="043:052:001">ʾam
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:052:002">ʾana
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:052:003">ḫairun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18010">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="043:076:001">wa-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:076:002">ẓalamnāhum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:076:003">wa-lākin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:076:004">kānū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:076:005">humu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="043:076:006">ẓ-ẓālimīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18011">
+          <persName key="variantreader_699">inakzeptable Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="045:021:012">sawāʾan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="045:021:013">maḥyāhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18012">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="046:024:008">ʿāriḍun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="046:024:009">mumṭirunā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18013">
+          <persName key="variantreader_425">grammatisch korrekte Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="046:035:022">balāġun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18014">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="032:012:001">wa-lau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="032:012:002">tarā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="032:012:003">ʾiḏi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="032:012:004">l-muǧrimūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="032:012:005">nākisū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="032:012:006">ruʾūsihim
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18015">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="047:015:001">maṯalu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:015:002">l-ǧannati
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18016">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="047:004:005">fa-ḍarba
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:004:006">r-riqābi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:004:012">fa-ʾimmā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:004:013">mannan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:004:014">baʿdu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:004:015">wa-ʾimmā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:004:016">fidāʾan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18017">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="047:013:001">wa-ka-ʾayyin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:013:002">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:013:003">qaryatin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18018">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="047:021:001">ṭāʿatun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:021:002">wa-qaulun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="047:021:003">maʿrūfun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18019">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="048:016:011">tuqātilūnahum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="048:016:012">ʾau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="048:016:013">yuslimūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18020">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="050:011:005">baldatan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="050:011:006">maitan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18021">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="050:023:003">hāḏā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="050:023:004">mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="050:023:005">ladayya
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="050:023:006">ʿatīdun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18022">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="051:015:001">ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="051:015:002">l-muttaqīna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="051:015:003">fī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="051:015:004">ǧannātin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="051:015:005">wa-ʿuyūnin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18023">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="051:016:001">ʾāḫiḏīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18024">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="054:006:006">ʾilā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:006:007">šaiʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:006:008">nukurin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18025">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="054:007:001">ḫuššaʿan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:007:002">ʾabṣāruhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18026">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="054:012:001">wa-faǧǧarna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:012:002">l-ʾarḍa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18027">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="054:027:001">ʾinnā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:027:002">mursilu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:027:003">n-nāqati
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18028">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="054:049:001">ʾinnā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:049:002">kulla
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:049:003">šaiʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:049:004">ḫalaqnāhu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="054:049:005">bi-qadarin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18029">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:090:011">ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18030">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:102:017">wa-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:102:018">ʾunzila
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:102:019">ʿala
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:102:020">l-malakaini
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18031">
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:102:020">l-milkaini
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18032">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:106:005">ʾau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:006">nunsiʾhā | nunsihā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18033">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:106:001">mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:002">nunsiku
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:003">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:004">ʾāyatin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:005">ʾau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:006">nansaḫahā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:007">naǧiʾ bi miṯlihā ʾau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:008">ḫairin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:009">minhā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18034">
+          <persName key="variantreader_280">Sālim b. ʿAbdallāh</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:106:001">mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:002">nansaḫ
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:003">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:004">ʾāyatin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:005">ʾau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:006">nunsikahā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18035">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:106:005">ʾau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:106:006">nansaʾhā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18036">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:104:004">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:104:005">taqūlū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:104:006">rāʿūnā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18037">
+          <persName key="variantreader_289">al-Ḥasan al-Baṣrī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:104:004">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:104:005">taqūlū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:104:006">rāʿinan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18038">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:105:009">l-mušrikīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18039">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:105:009">l-mušrikūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18040">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:057:017">wa-l-kuffāra | wa-l-kuffāri
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18041">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:057:015">wa-min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:057:016">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:057:017">l-kuffāra
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:057:018">ʾauliyāʾa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18042">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:111:005">ʾillā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:111:006">man
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:111:007">kāna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:111:008">yahūdiyyan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:111:009">ʾau
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:111:010">naṣrāniyyan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18043">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:117:011">fa-yakūnu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18044">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:073:010">fa-yakūnu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18045">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:073:010">fa-yakūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18046">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="036:001:001">yā-sīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18047">
+          <persName key="variantreader_425">grammatisch korrekte Lesart</persName>
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="036:001:001">yā-sīnu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18048">
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <persName key="variantreader_403">Lesart der Leute aus Medina</persName>
+          <persName key="variantreader_414">Abū Ǧaʿfar Muḥammad</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:119:006">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:119:007">tusʾal
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18049">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:119:006">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:119:007">tusʾalu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18050">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:119:006">wa-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:119:007">tusʾalu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18051">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:119:006">wa-lan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:119:007">tusʾala
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18052">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:124:016">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:124:017">yanālu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:124:018">ʿahdi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:124:019">ẓ-ẓālimūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18053">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:125:007">wa-ttaḫiḏū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18054">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:125:007">ttaḫaḏū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18055">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:126:020">wa-man
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:021">kafara
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:022">fanumatiʿuhū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:023">qalīlan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:024">ṯumma
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:025">naḍṭarruhū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:026">ʾilā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:027">ʿaḏābi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:028">n-nāri
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18056">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:126:020">wa-man
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:021">kafara
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:022">fanumatiʿuhū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:023">qalīlan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:024">ṯumma
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:025">naḍṭarruhū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:026">ʾilā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:027">ʿaḏābi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:028">n-nāri
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18057">
+          <persName key="variantreader_33">Yaḥyā b. Waṯṯāb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:126:022">fa-ʾimtiʿhū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:023">qalīlan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:024">ṯumma
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:126:025">ʾiḍṭarruhū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18058">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:127:008">yaqūlāni rabbanā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18059">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:132:001">wa-waṣṣā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:002">bihā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:003">ʾibrāhīmu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:004">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:005">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:006">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:007">ʾan yā-baniyya ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:008">llāha
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:009">ṣṭafā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:010">lakumu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:011">d-dīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18060">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:132:001">wa-waṣṣā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:002">bihā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:003">ʾibrāhīmu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:004">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:005">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:006">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:007">ʾan yā-baniyya ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:008">llāha
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:009">ṣṭafā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:010">lakumu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:132:011">d-dīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18061">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:133:016">naʿbudu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:133:017">ʾilāhaka
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:133:018">wa-ʾilāha
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:133:019">ʾābāʾika
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18062">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:133:018">wa-ʾilāha
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:133:019">ʾabīka
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18063">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:138:001">ṣibġata
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:138:002">llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18064">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:138:001">ṣibġatu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18065">
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <persName key="variantreader_414">Abū Ǧaʿfar Muḥammad</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:148:004">muwallāhā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18066">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_425">grammatisch korrekte Lesart</persName>
+          <persName key="variantreader_646">Einige Koranleser</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="063:010:019">ʾakūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18067">
+          <persName key="variantreader_646">Einige Koranleser</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="021:103:001">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="021:103:002">yaḥzunuhumu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="021:103:003">l-fazaʿu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="021:103:004">l-ʾakbaru
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18068">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:150:026">wa-ḫšaunī | wa-ḫšauni
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18069">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:154:008">ʾamwātun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18070">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:081:001">wa-yaqūlūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:081:002">ṭāʿatun | ṭāʿatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18071">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:155:002">bi-šaiʾin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18072">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:155:002">bi-ʾašyāʾin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18073">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:156:005">qālū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:156:006">ʾinnā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:156:007">li-llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18074">
+          <persName key="variantreader_646">Einige Koranleser</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:158:015">ʾallā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:158:016">yaṭṭawwafa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18075">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:158:018">wa-man
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:158:019">taṭawwaʿa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:158:020">ḫairan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18076">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <persName key="variantreader_443">Kodex des Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:158:018">wa-man
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:158:019">yaṭawwaʿ
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18077">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:161:011">wa-l-malāʾikati
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:161:012">wa-n-nāsi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18078">
+          <persName key="variantreader_46">al-Ḥasan al-Baṣrī</persName>
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:161:009">laʿnatu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:161:010">llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:161:011">wa-l-malāʾikatu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:161:012">wa-n-nāsu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:161:013">ʾaǧmaʿūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18079">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:171:013">ṣummun | ṣumman
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:171:014">bukmun | bukman
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:171:015">ʿumyun | ʿumyan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18080">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="020:069:008">ʾinnamā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="020:069:009">ṣanaʿū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="020:069:010">kaidu | kaida
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="020:069:011">sāḥirin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18081">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="029:025:008">mawaddata | mawaddatu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18082">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="092:003:001">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:003:002">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:003:003">wa-ḏ-ḏakara
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:003:004">wa-l-ʾunṯā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18083">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="092:003:001">wa-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:003:002">ḫalaqa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:003:003">ḏ-ḏakara
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:003:004">wa-l-ʾunṯā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18084">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:173:004">l-maitata | l-maitatu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18085">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:177:002">l-birra | l-birru
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18086">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:180:001">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:180:002">yaḥsabanna | taḥsabanna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18087">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:162:015">wa-l-muqīmūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:162:017">wa-l-muʾtūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18088">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:162:015">wa-l-muqīmīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18089">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="012:070:001">fa-lammā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:002">ǧahhazahum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:003">bi-ǧahāzihim
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:004">wa-ǧaʿala
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:005">s-siqāyata
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18090">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="012:070:001">fa-lammā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:002">ǧahhazahum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:003">bi-ǧahāzihim
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:004">ǧaʿala
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="012:070:005">s-siqāyata
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18091">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:184:010">fa-ʿiddatun | fa-ʿiddatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18092">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="061:011:001">tuʾminūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:002">bi-llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:003">wa-rasūlihī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:004">wa-tuǧāhidūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:005">fī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:006">sabīli
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:007">llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:008">bi-ʾamwālikum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:009">wa-ʾanfusikum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:010">ḏālikum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:011">ḫairun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:012">lakum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:013">ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:014">kuntum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:011:015">taʿlamūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18093">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="061:012:001">yaġfir
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="061:012:002">lakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18094">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="063:001:013">wa-llāhu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="063:001:014">yašhadu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="063:001:015">ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="063:001:016">l-munāfiqīna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="063:001:017">la-kāḏibūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18095">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="063:010:018">fa-ʾaṣṣaddaqa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="063:010:019">wa-ʾakun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18096">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="065:008:001">wa-ka-ʾayyin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="065:008:002">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="065:008:003">qaryatin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18097">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="066:004:001">ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:002">tatūbā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:003">ʾila
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:004">llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:005">fa-qad
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:006">ṣaġat
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:007">qulūbukumā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18098">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="067:020:011">ʾini
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="067:020:012">l-kāfirūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="067:020:013">ʾillā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="067:020:014">fī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="067:020:015">ġurūrin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18099">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:019:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:019:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:019:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18100">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:024:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:024:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:024:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18101">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:028:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:028:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:028:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18102">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:034:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:034:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:034:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18103">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:037:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:037:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:037:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18104">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:040:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:040:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:040:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18105">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:045:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:045:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:045:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18106">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:047:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:047:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:047:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18107">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:049:001">wailun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:049:002">yaumaʾiḏin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="077:049:003">li-l-mukaḏḏibīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18108">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="084:004:001">wa-ʾalqat
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="084:004:002">mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="084:004:003">fīhā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="084:004:004">wa-taḫallat
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18109">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="089:016:009">rabbiya
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="089:016:010">ʾahānanī
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18110">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="092:001:001">wa-l-laili
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:001:002">ʾiḏā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:001:003">yaġšā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18111">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="092:002:001">wa-n-nahāri
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:002:002">ʾiḏā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:002:003">taǧallā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18112">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="092:003:001">wa-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="092:003:002">ḫalaqa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18113">
+          <persName key="variantreader_425">grammatisch korrekte Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="098:007:009">l-bariyyati
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18114">
+          <persName key="variantreader_405">Lesart der Leute aus dem Ḥiǧāz</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="098:007:009">l-barīʾati
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18115">
+          <persName key="variantreader_425">grammatisch korrekte Lesart</persName>
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:185:001">šahru
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:185:002">ramaḍāna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18116">
+          <persName key="variantreader_46">al-Ḥasan al-Baṣrī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:185:001">šahra
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18117">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:187:005">falā rufūṯa wa lā fusūqa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18118">
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:187:026">wa-tbiʿū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18119">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:191:012">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:013">tuqātilūhum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:014">ʿinda
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:015">l-masǧidi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:016">l-ḥarāmi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:017">ḥattā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:018">yuqātilūkum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:019">fīhi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:020">fa-ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:021">qātalūkum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:022">fa-qtulūhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18120">
+          <persName key="variantreader_459">Anhänger des ʿAbdallāh b. Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:191:012">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:013">taqtulūhum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:014">ʿinda
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:015">l-masǧidi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:016">l-ḥarāmi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:017">ḥattā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:191:018">yaqtulūkum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18121">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:196:001">wa-ʾatimmu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:196:002">l-ḥaǧǧa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:196:003">wa-l-ʿumrata
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:196:004">ʾilā baiti llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18122">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:196:001">wa-ʾatimmu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:196:002">l-ḥaǧǧa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:196:003">wa-l-ʿumrata | wa-l-ʿumratu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:196:004">li-llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18123">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:196:031">ṣadaqatin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18124">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:196:053">wa-sabʿatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18125">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:197:009">rafaṯa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:010">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:011">fusūqa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:012">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:013">ǧidāla
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18126">
+          <persName key="variantreader_19">Muǧāhid b. Ǧabr</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:197:008">fa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:009">rafaṯu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:010">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:011">fusūqu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:012">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:197:013">ǧidālu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18127">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:204:009">wa-yušhidu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:204:010">llāha
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:204:011">ʿalā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:204:012">mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:204:013">fī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:204:014">qalbihī
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18128">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:204:009">wa-yašhadu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:204:010">llāhu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18129">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:210:011">wa-l-malāʾikatu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18130">
+          <persName key="variantreader_403">Lesart der Leute aus Medina</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:210:011">wa-l-malāʾikati
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18131">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:212:001">zuyyina | zuyyinat
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18132">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:214:016">wa-zulzilū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:214:017">ḥattā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:214:018">yaqūla
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:214:019">r-rasūlu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18133">
+          <persName key="variantreader_19">Muǧāhid b. Ǧabr</persName>
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <persName key="variantreader_403">Lesart der Leute aus Medina</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:214:018">yaqūlu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:214:019">r-rasūlu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18134">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:217:005">ʿan qitālin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:217:006">fīhi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18135">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:221:001">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:221:002">tankiḥu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:221:003">l-mušrikāti
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18136">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:221:001">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:221:002">tunkiḥu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:221:003">l-mušrikāti
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18137">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:222:013">ḥattā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:222:014">yataṭahharna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18138">
+          <persName key="variantreader_646">Einige Koranleser</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:222:013">ḥattā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:222:014">yaṭhurna | yaṭṭahharna | yaṭhurna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18139">
+          <persName key="variantreader_425">grammatisch korrekte Lesart</persName>
+          <persName key="variantreader_477">al-Farrāʾ</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:222:014">yaṭṭahharna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18140">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:226:005">tarabbuṣu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18141">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:226:005">tarabbuṣun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18142">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:228:024">bi-raddatihinna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18143">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:229:016">ʾillā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:017">ʾan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:018">taḫāfū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18144">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <persName key="variantreader_403">Lesart der Leute aus Medina</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:229:016">ʾillā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:017">ʾan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:018">yuḫāfā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18145">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:229:016">ʾillā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:017">ʾan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:018">yaẓannāʾ
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:019">ʾallā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:020">yuqīmā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:021">ḥudūda
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:229:022">llāhi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18146">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:233:010">r-raḍāʿata
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18147">
+          <persName key="variantreader_411">Lesart der Beduinen</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:233:010">r-riḍāʿata
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18148">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:236:017">qadaruhū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18149">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:236:017">qadarahū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18150">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:237:005">ʾan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:237:006">tamassūhunna | tumāssūhunna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18151">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:238:004">wa ʿalā ṣ-ṣalāti
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:238:005">l-wusṭā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18152">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:238:004">wa-ṣ-ṣalāta
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18153">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:240:001">kutiba
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:002">ʿalaihim
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:003">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:004">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:005">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:006">l-waṣiyyatan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:007">li-ʾazwāǧihim
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18154">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:240:002">yutawaffauna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:003">minkum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:004">wa-yaḏarūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:005">ʾazwāǧan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:006">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="002:240:007">famatāʿun li-ʾazwāǧihim
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18155">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:240:006">waṣiyyatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18156">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:245:008">yuḍāʿifahū | yuḍāʿifuhū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18157">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:246:018">nuqātil | yuqātil | yuqātilu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18158">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="002:249:028">qalīlan | qalīlun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18159">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_757">ʿUmar b. al-Ḫaṭṭāb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:002:006">l-ḥayyu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:002:007">l-qayyāmu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18160">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:013:008">fiʾatun | fiʾatan | fiʾatin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18161">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:017:001">aṣ-ṣābirīna | wa-ṣ-ṣādiqūna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:017:002">wa-ṣ-ṣādiqīna | wa-ṣ-ṣādiqūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18162">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:018:003">ʾannahū | ʾinnahū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18163">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:021:010">wa-yaqtulūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18164">
+          <persName key="variantreader_42">al-Kisāʾī</persName>
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:021:010">wa-yuqātilūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18165">
+          <persName key="variantreader_443">Kodex des Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:021:010">wa-qatalū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18166">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:028:001">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:028:002">yattaḫiḏi | yattaḫiḏu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18167">
+          <persName key="variantreader_646">Einige Koranleser</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:036:008">wa-llāhu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:036:009">ʾaʿlamu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:036:010">bi-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:036:011">waḍaʿtt
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18168">
+          <persName key="variantreader_765">Mögliche Wortfom</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:037:009">zakariyyā | zakariyā | zakariyyāʾa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18169">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:039:001">fa-nādathu | fa-nādāhu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18170">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:039:008">ʾanna | ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18171">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:039:001">fa-nādāhu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:002">l-malāʾikatu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:003">wa-huwa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:004">qāʾimun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:005">yuṣallī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:006">fi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:007">l-miḥrābi yā zakariyyā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:008">ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:009">llāha
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:039:010">yubašširuka
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18172">
+          <persName key="variantreader_459">Anhänger des ʿAbdallāh b. Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:039:010">yubaširuka
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18173">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:039:010">yubašširuka
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18174">
+          <persName key="variantreader_760">Wortform der Leute aus dem Hedschas</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:039:010">ʾabširtu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18175">
+          <persName key="variantreader_98">Sufyān b. ʿUyaina</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:039:010">yubširu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18176">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:049:018">fa-ʾanfuḫuhā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18177">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:049:018">fa-ʾanfuḫuhā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:049:019">---
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18178">
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:064:005">ʾilā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:064:006">kalimatin ãdlin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:064:007">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:064:008">bainanā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:064:009">wa-bainakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18179">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:064:011">naʿbuda | naʿbudu | naʿbud
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18180">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:071:007">wa-taktumūna | wa-taktumū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18181">
+          <persName key="variantreader_1">ʿĀṣim</persName>
+          <persName key="variantreader_47">al-Aʿmaš</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:075:008">yuʾaddih
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18182">
+          <persName key="variantreader_40">Ibn Kaṯīr</persName>
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:079:024">talʿlamūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18183">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:079:024">tuʿallimūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18184">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:080:001">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:080:002">yaʾmurakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18185">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:080:001">wa-ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:080:002">yaʾmurakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18186">
+          <persName key="variantreader_33">Yaḥyā b. Waṯṯāb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:081:006">li-mā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18187">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:081:006">la-mā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18188">
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:097:001">fīhi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:097:002">ʾāyātun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:097:003">bayyinatun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18189">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:118:015">wa-qad
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:118:016">badā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:118:017">l-baġḍāʾu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:118:018">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:118:019">ʾafwāhihim
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18190">
+          <persName key="variantreader_42">al-Kisāʾī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:120:013">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:120:014">yaḍirrukum | yaḍurkum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18191">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:121:005">tubwiʾu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:121:006">l-muʾminīna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:121:007">maqāʿida
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:121:008">li-l-qitāli
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18192">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:122:007">wa-llāhu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:122:008">waliyyuhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18193">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:140:003">qarḥun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18194">
+          <persName key="variantreader_459">Anhänger des ʿAbdallāh b. Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:140:007">qurḥun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18195">
+          <persName key="variantreader_46">al-Ḥasan al-Baṣrī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:142:012">wa-yaʿlami
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:142:013">ṣ-ṣābirīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18196">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:142:012">wa-yaʿlama
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:142:013">ṣ-ṣābirīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18197">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:147:003">qaulahum | qauluhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18198">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:150:002">llāhu | llāha
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18199">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:153:002">tuṣʿidūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18200">
+          <persName key="variantreader_46">al-Ḥasan al-Baṣrī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:153:001">ʾiḏ
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:153:002">taṣʿadūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18201">
+          <persName key="variantreader_723">baʿḍ al-ʿarab </persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:153:010">ʾuḫrātikum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18202">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:153:010">ʾuḫrākum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18203">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:154:009">yaġšā | taġšā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18204">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:154:012">wa-ṭāʾifatun | wa-ṭāʾifatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18205">
+          <persName key="variantreader_403">Lesart der Leute aus Medina</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:161:007">yuġalla
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18206">
+          <persName key="variantreader_459">Anhänger des ʿAbdallāh b. Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:161:005">yuġal
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18207">
+          <persName key="variantreader_26">Abū ʿAbdarraḥmān as-Sulamī</persName>
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:161:005">yaġulla
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18208">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:170:001">fariḥīna | fariḥūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18209">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:171:006">wa-ʾanna | wa-ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18210">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:178:002">yaḥsabanna | taḥsabanna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18211">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <persName key="variantreader_443">Kodex des Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:181:012">sa-yuktabu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18212">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:001:009">wāḥidatin | wāḥidin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18213">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:001:023">wa-l-ʾarḥāma
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18214">
+          <persName key="variantreader_27">an-Naḫaʿī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:001:023">wa-l-ʾarḥāmi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18215">
+          <persName key="variantreader_60">Abū Bakr b. Abī ʾUwais</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:001:021">tassāʾalūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18216">
+          <persName key="variantreader_46">al-Ḥasan al-Baṣrī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:002:013">ʾinnahū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:002:014">kāna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:002:015">ḥauban
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:002:016">kabīran
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18217">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:003:020">fa-wāḥidatan | fa-wāḥidatun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18218">
+          <persName key="variantreader_41">Nāfiʿ</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:005:009">qiyamā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18219">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:006:007">fa-ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:006:008">ʾaḥastum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:006:009">minhum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:006:010">rušdan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18220">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:015:001">wa-llātī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:015:002">yaʾtīna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:015:003">bi-l-fāḥišata
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18221">
+          <persName key="variantreader_765">Mögliche Wortfom</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:030:007">nuṣlīhi | naṣlīhi
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18222">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:031:011">mudḫalan | madḫalan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18223">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:034:015">fa-ṣ-ṣawāliḥu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:034:016">qawānatu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18224">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:034:019">bi-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:034:020">ḥafiẓa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:034:021">llāhu | llāha
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18225">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:036:008">ʾiḥsānan | ʾiḥsānun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18226">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:036:013">wa-l-ǧāri
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:036:014">ḏi
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:036:015">l-qurbā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18227">
+          <persName key="variantreader_637">Korankodex der Leute von Kufa</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:036:013">wa-l-ǧāra
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:036:014">ḏā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:036:015">l-qurbā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18228">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:040:009">ḥasanatan | ḥasanatun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18229">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:075:016">ʾaḫriǧnā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:075:017">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:075:018">---
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:075:019">l-qaryati llatī kānat
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:075:020">ẓālimati
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18230">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:081:008">ṭāʾifatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18231">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:081:007">bayyata
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:081:008">mubayyitun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:081:009">minhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18232">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:081:007">bayyat
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:081:008">ṭāʾifatun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18233">
+          <persName key="variantreader_46">al-Ḥasan al-Baṣrī</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:090:011">ḥaṣiratan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:090:012">ṣudūruhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18234">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_459">Anhänger des ʿAbdallāh b. Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:094:009">fa-tataṯabbatū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18235">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:094:015">s-salama
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18236">
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:117:006">ʾuṯnan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18237">
+          <persName key="variantreader_60">Abū Bakr b. Abī ʾUwais</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:117:006">ʾunuṯan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18238">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:119:001">wa-la-ʾuḍillinnahum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:119:002">wa-la-ʾumannīhum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18239">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:141:022">wa-namnaʿkum | wa-namnaʿakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18240">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:141:022">wa-manaʿnākum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:141:023">mina
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:141:024">l-muʾminīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18241">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:164:001">wa-rusulan | wa-rusulun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18242">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:164:001">wa-rusulun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:002">qad
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:003">qaṣaṣnāhum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:004">ʿalaika
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:005">min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:006">qablu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:007">wa-rusulun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:008">lam
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:009">naqṣuṣhum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:164:010">ʿalaika
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18243">
+          <persName key="variantreader_33">Yaḥyā b. Waṯṯāb</persName>
+          <persName key="variantreader_47">al-Aʿmaš</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:002:027">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:002:028">yuǧrimannakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18244">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:002:027">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:002:028">yaǧrimannakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18245">
+          <persName key="variantreader_47">al-Aʿmaš</persName>
+          <persName key="variantreader_761">einige (Grammatiker?, Koranleser?)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:002:029">šanaʾānu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18246">
+          <persName key="variantreader_47">al-Aʿmaš</persName>
+          <persName key="variantreader_442">Mehrheit der Leser</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:002:029">šanaʾanu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18247">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:002:031">ʾan | ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18248">
+          <persName key="variantreader_654">Textvariante des Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:002:031">ʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:002:032">yaṣuddūkum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18249">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:006:015">wa-ʾarǧulikum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18250">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:038:001">wa-s-sāriqu | wa-s-sāriqa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:038:002">wa-s-sāriqatu | wa-s-sāriqata
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18251">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:045:005">n-nafsa | n-nafsu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:007">wa-l-ʿaina | wa-l-ʿainu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:009">wa-l-ʾanfa | wa-l-ʾanfu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:011">wa-l-ʾuḏuna | wa-l-ʾuḏunu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:013">wa-s-sinna | wa-s-sinnu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:015">wa-l-ǧurūḥa | wa-l-ǧurūḥu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18252">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:045:005">n-nafsa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:007">wa-l-ʿaina
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:009">wa-l-ʾanfa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:011">wa-l-ʾuḏuna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:013">wa-s-sinna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:015">wa-l-ǧurūḥa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18253">
+          <persName key="variantreader_42">al-Kisāʾī</persName>
+          <persName key="variantreader_283">der Prophet</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:045:007">wa-l-ʿainu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:009">wa-l-ʾanfu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:011">wa-l-ʾuḏunu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:013">wa-s-sinnu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:045:015">wa-l-ǧurūḥu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18254">
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:046:025">wa-mauʿiẓatun | wa-mauʿiẓatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18255">
+          <persName key="variantreader_5">Ḥamza</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:047:001">wa-la-yaḥkum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18256">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:047:001">wa-l-yaḥkum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18257">
+          <persName key="variantreader_94">Ismāʿīl b. Muslim</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:053:001">wa-yaqūlu | wa-yaqūlu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18258">
+          <persName key="variantreader_432">Korankodex der Leute von Medina </persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:053:001">yaqūlu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:053:002">llaḏīna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:053:003">ʾāmanū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18259">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:054:015">ʾaḏillatin |ʾaḏillatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18260">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:054:015">ʾaḏillatan
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:054:016">ʿala
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:054:017">l-muʾminīna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:054:018">ġalẓāʾin
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:054:019">ʿala
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:054:020">l-kāfirīna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18261">
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:057:017">wa min-l-kuffāra
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18262">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:059:018">wa-ʾanna | wa-ʾinna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18263">
+          <persName key="variantreader_654">Textvariante des Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:064:011">bal
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:064:012">yadāhu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:064:013">busṭāni | bisṭāni
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18264">
+          <persName key="variantreader_654">Textvariante des Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:089:030">ṯalāṯati
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:089:031">ʾayyāmin mutatabiʿātin
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18265">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:105:007">yaḍurrukum | yaḍurkum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18266">
+          <persName key="variantreader_19">Muǧāhid b. Ǧabr</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:110:013">ʾāyadtuka
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18267">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:112:007">hal
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:112:008">yastaṭīʿu | tastaṭīʿu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18268">
+          <persName key="variantreader_1">ʿĀṣim</persName>
+          <persName key="variantreader_403">Lesart der Leute aus Medina</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:112:008">yastaṭīʿu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18269">
+          <persName key="variantreader_227">ʿĀʾiša</persName>
+          <persName key="variantreader_562">Muʿāḏ b. Ǧabal</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:112:007">hal
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:112:008">tastaṭīʿu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18270">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:114:012">takun
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:114:013">lanā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="005:114:014">ʿīdan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18271">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:114:012">wa-tahun | takūnu
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18272">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="005:119:004">yaumu | yauma
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18273">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:014:006">fāṭiri | fāṭira
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18274">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:023:009">rabbinā | rabbanā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18275">
+          <persName key="variantreader_217">ʿAlqama b. Qais</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:023:009">rabbanā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18276">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:033:007">fa-ʾinnahum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:033:008">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:033:009">yukaḏḏibūnaka
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18277">
+          <persName key="variantreader_230">ʿAlī b. Abī Ṭālib</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:033:007">fa-ʾinnahum
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:033:008">lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:033:009">yaukḏibūnaka
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18278">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:038:006">wa-lā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:038:007">ṭāʾirin | ṭāʾirun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18279">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:040:002">ʾa-raʾaitakum | ʾa-raaitakum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18280">
+          <persName key="variantreader_458">allgemein übliche Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:054:014">ʾinnahū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:054:025">fa-ʾinnahū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18281">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:054:014">ʾannahū
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:054:025">fa-ʾannahū | fa-ʾinnahū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18282">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:055:005">sabīlu | sabīla
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18283">
+          <persName key="variantreader_230">ʿAlī b. Abī Ṭālib</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:057:018">yaquṣṣu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:057:019">l-ḥaqqa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18284">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:057:018">yaqḍī
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="006:057:019">l-ḥaqqa
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18285">
+          <persName key="variantreader_372">grammatisch möglich</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:059:020">ḥabbatin | ḥabbatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18286">
+          <persName key="variantreader_765">Mögliche Wortfom</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:063:010">wa-ḫufyatan | wa-ḫifyatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18287">
+          <persName key="variantreader_699">inakzeptable Lesart</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:063:010">wa-ḫufwatan | wa-ḫifwatan
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18288">
+          <persName key="variantreader_401">Lesart der Leute aus Kufa</persName>
+          <persName key="variantreader_637">Korankodex der Leute von Kufa</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:063:012">ʾanǧēnā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18289">
+          <persName key="variantreader_761">einige (Grammatiker?, Koranleser?)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:063:012">ʾanǧānā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18290">
+          <persName key="variantreader_445">Lesart der Leute</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:063:012">ʾanǧaitanā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18291">
+          <persName key="variantreader_761">einige (Grammatiker?, Koranleser?)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:074:005">ʾāzara | ʾāzaru
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18292">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="006:111:012">qubulan (?)
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18293">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="020:015:004">fa-kaifa yaʿlamuhā ʾaḥadun wa-qad kidtu
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="020:015:005">ʾan ʾuḫfīhā min nafsī la-ʾallā yaʿlamuhā maḫlūqun
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18294">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="036:055:007">fakihūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18295">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:079:011">fa-min
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:079:012">nafsika
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18296">
+          <persName key="variantreader_443">Kodex des Ibn Masʿūd</persName>
+          <persName key="variantreader_454">Kodex des Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="004:079:011">fa-bi-ḏanbika wa-ʾana katabtuhā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="004:079:012">ʿalaihā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18297">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="003:081:004">miṯāqa
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:081:005">n-nabiyyīna
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:081:006">la-mā
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="003:081:007">ʾātaitukum
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18298">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="021:098:007">haṣabu (?) | haḍabu (?)
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18299">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="062:009:010">fa-sʿau
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18300">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <persName key="variantreader_240">Ubayy b. Kaʿb</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="062:009:010">fa-mḍū
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18301">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="066:004:005">fa-qad
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:006">ṣaġat
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18302">
+          <persName key="variantreader_6">Ibn Masʿūd</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="066:004:005">fa-qad
+                            <w xml:lang="ara"/>
+                        </w>
+            <w n="066:004:006">zāġat
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18303">
+          <persName key="variantreader_192">Ibn ʿAbbās</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="084:019:001">la-tarkabunna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18304">
+          <persName key="variantreader_750">Referenztext</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="107:005:005">sāhūna
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18305">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="034:051:002">yarā
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+        <item xml:id="variant_18306">
+          <persName key="variantreader_193">unbenannt (ohne nähere Angaben)</persName>
+          <title key="variantsource_"/>
+          <ab>
+            <w n="077:011:003">ʾuqqitat
+                            <w xml:lang="ara"/>
+                        </w>
+          </ab>
+        </item>
+      </list>
+    </body>
+  </text>
+</TEI>

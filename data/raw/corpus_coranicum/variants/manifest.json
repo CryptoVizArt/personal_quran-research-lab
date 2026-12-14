@@ -1,0 +1,141 @@
+{
+  "source": "https://github.com/telota/corpus-coranicum-tei",
+  "citation": "Corpus Coranicum Project, ed. Michael Marx. TEI Data. Berlin-Brandenburg Academy of Sciences and Humanities, 2024.",
+  "license": "CC BY-SA 4.0",
+  "files": [
+    {
+      "source_path": "data/quran_variants/allvariants.xml",
+      "original_git_blob_sha1": "4f72ff017a4a84e3c21af3495a25e58915734ff7",
+      "parts": [
+        {
+          "path": "allvariants.xml.part-001",
+          "git_blob_sha1": "84be0bbdaf69b81f63ab6dacb0aab415ca0ed8d7"
+        },
+        {
+          "path": "allvariants.xml.part-002",
+          "git_blob_sha1": "9de8307943164624566cba4d40006ba910e7c1c9"
+        },
+        {
+          "path": "allvariants.xml.part-003",
+          "git_blob_sha1": "980c50b359e46b2cdb228d93a806a42eecdf3d7a"
+        },
+        {
+          "path": "allvariants.xml.part-004",
+          "git_blob_sha1": "8018a2a022277d64913ae8ad52bc122abc0728a9"
+        },
+        {
+          "path": "allvariants.xml.part-005",
+          "git_blob_sha1": "b57809ced0429953bbc0c7eca480993e97f2707e"
+        },
+        {
+          "path": "allvariants.xml.part-006",
+          "git_blob_sha1": "17eb12abbb27ae37beb26eb044239e82d6dd647f"
+        },
+        {
+          "path": "allvariants.xml.part-007",
+          "git_blob_sha1": "b234beb6090a76cc2030cce5ffbb9d6e1b8e8644"
+        },
+        {
+          "path": "allvariants.xml.part-008",
+          "git_blob_sha1": "490003fcc6fa144d62c5a1f548694f7170d8806f"
+        },
+        {
+          "path": "allvariants.xml.part-009",
+          "git_blob_sha1": "dad7c5b4218b956b8b3bb6020cc7c4e97c1c6d4a"
+        },
+        {
+          "path": "allvariants.xml.part-010",
+          "git_blob_sha1": "f9da60a7ec53d72f1fb59e2583804f2dd94f65e7"
+        },
+        {
+          "path": "allvariants.xml.part-011",
+          "git_blob_sha1": "b2cf31a7c70b68fec81097724974b5667d48e622"
+        },
+        {
+          "path": "allvariants.xml.part-012",
+          "git_blob_sha1": "eb90634417d1b7f4694cdec78018f05fe80ca706"
+        },
+        {
+          "path": "allvariants.xml.part-013",
+          "git_blob_sha1": "b6e0cca5b021e3f3f8929a2226459fd7a189ddd1"
+        },
+        {
+          "path": "allvariants.xml.part-014",
+          "git_blob_sha1": "3c9e82a42bb29a4632f4421f1c451f7f4954a677"
+        },
+        {
+          "path": "allvariants.xml.part-015",
+          "git_blob_sha1": "598309ea18d65a38ec87b464c546daf65ebe70b0"
+        },
+        {
+          "path": "allvariants.xml.part-016",
+          "git_blob_sha1": "4efe4000c41c325f7fc2efe988f9d3c34d9ee168"
+        },
+        {
+          "path": "allvariants.xml.part-017",
+          "git_blob_sha1": "302de424a36198adfb02032a07226b53b796a41d"
+        },
+        {
+          "path": "allvariants.xml.part-018",
+          "git_blob_sha1": "da01c878fc9a4cf7841b6a1ab5dace1e266c962f"
+        },
+        {
+          "path": "allvariants.xml.part-019",
+          "git_blob_sha1": "68860416131a7006f6337fb6254246264f196832"
+        },
+        {
+          "path": "allvariants.xml.part-020",
+          "git_blob_sha1": "ffb1ffd49e244154f4ececb037ed27acdb570620"
+        },
+        {
+          "path": "allvariants.xml.part-021",
+          "git_blob_sha1": "be5403bf0fdb96494b6dc05bdfb09b26dd020fc0"
+        },
+        {
+          "path": "allvariants.xml.part-022",
+          "git_blob_sha1": "b224f0bca677ee614b1250705df186058f783b0c"
+        },
+        {
+          "path": "allvariants.xml.part-023",
+          "git_blob_sha1": "71b6e02c241e382c3c2dad8b0f29a84d5992c8cd"
+        },
+        {
+          "path": "allvariants.xml.part-024",
+          "git_blob_sha1": "f4ce43617a9edf998eb4c3c6934f17c0211c83b6"
+        },
+        {
+          "path": "allvariants.xml.part-025",
+          "git_blob_sha1": "f78cea338d9a46cc96fdfb86512e3d6d37fde151"
+        }
+      ]
+    },
+    {
+      "source_path": "data/quran_variants/reader.xml",
+      "original_git_blob_sha1": "b06f576e6400becadd809de87f180d45ae2efc8b",
+      "parts": [
+        {
+          "path": "reader.xml.part-001",
+          "git_blob_sha1": "81d015fa795a06b0409748a626701c0afdf1e5de"
+        },
+        {
+          "path": "reader.xml.part-002",
+          "git_blob_sha1": "490bc1eb39a8f782771579e0945b5bcc832f6415"
+        },
+        {
+          "path": "reader.xml.part-003",
+          "git_blob_sha1": "b4163ddab26411a1afe8d22b76ed5dc44fdd8cd9"
+        }
+      ]
+    },
+    {
+      "source_path": "data/quran_variants/sources.xml",
+      "original_git_blob_sha1": "310ff19ea23db86dfb7ed8c876e324a601a4f4d6",
+      "parts": [
+        {
+          "path": "sources.xml.part-001",
+          "git_blob_sha1": "310ff19ea23db86dfb7ed8c876e324a601a4f4d6"
+        }
+      ]
+    }
+  ]
+}

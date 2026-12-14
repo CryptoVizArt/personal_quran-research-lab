@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — v0.6.0
+- Independently reread all 17 QAC fragments and recomputed integrated index statistics for every verse: zero mismatches, duplicate segment IDs or fragment blob mismatches.
+- Mapped 18,000 pinned Corpus Coranicum variant catalogue items to the 6,236-verse index; 3,492 verses with mapped entries; 10 items without valid references and 8 out-of-index word references. Coverage CSV readback verified. Regex extraction, not XML schema validation.
+- Full pinned Bukhari source read through connector, blob identifier matched; not archived. Full Tabari fetch exceeded connector size limit. Local Git checkout blocked by DNS; MASAQ and remaining sources pending.
+
 ## 2026-12-14 — v0.5.0
 - Joined all 6,236 verse IDs to both chapter chronology schemes and QAC coverage counts; readback checked all totals.
 - Archived a concordance sample, intertext categories and one early Arabic poetry edition; source blob identities verified.

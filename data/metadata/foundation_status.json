@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "date": "2026-12-14",
   "text": {
     "uthmani": {
@@ -68,14 +68,24 @@
       "files": 3,
       "parts": 29,
       "manifest": "data/raw/corpus_coranicum/variants/manifest.json",
-      "xml_schema_validation": false
+      "xml_schema_validation": false,
+      "variant_mapping": {
+        "status": "initial_mapping_readback_verified",
+        "file": "data/processed/cc_variant_verse_coverage.csv",
+        "qc": "data/metadata/cc_variant_mapping_qc.json",
+        "catalogue_items": 18000,
+        "verses_with_catalogue_entries": 3492,
+        "items_without_valid_reference": 10,
+        "out_of_index_word_references": 8,
+        "coverage_rows": 6236
+      }
     }
   },
   "exegesis": {
-    "status": "tabari_pinned_edition_header_verified_full_text_pending"
+    "status": "tabari_pinned_header_verified_full_fetch_exceeds_connector_limit"
   },
   "comparative": {
-    "status": "one_early_poetry_pilot_archived_bukhari_header_verified",
+    "status": "one_early_poetry_pilot_archived_bukhari_full_source_read_blob_id_matched_not_archived",
     "pilot_count": 1
   },
   "study_count": 0,
@@ -89,13 +99,19 @@
       "qac_root_annotated_segments": 49968,
       "qac_lemma_annotated_segments": 74608
     },
-    "git_blob": "15be65b93d601269ca9424c110f2d37f119cbd64"
+    "git_blob": "15be65b93d601269ca9424c110f2d37f119cbd64",
+    "qac_independent_readback": {
+      "status": "pass",
+      "report": "data/metadata/qac_integrated_readback_qc.json",
+      "verse_row_mismatches": 0
+    }
   },
   "quality": {
     "status": "partial",
     "local_python_execution": false,
     "primary_publisher_byte_check": false,
-    "tei_schema_validation": false
+    "tei_schema_validation": false,
+    "local_git_checkout": "blocked_dns_resolution_in_execution_environment"
   },
   "dashboard": {
     "status": "static_html_committed",

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-14",
+  "status": "initial_structural_checks_passed",
+  "text_source": "Tanzil Uthmani 1.1 via mirror",
+  "text_sha256": "ac0724796cbbda0f4801470fbbd11d0f3c5802067bae0493466d0128b0c667af",
+  "metadata_sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+  "text_noncomment_records": 6236,
+  "metadata_surahs": 114,
+  "metadata_ayah_sum": 6236,
+  "metadata_offsets_consistent": true,
+  "unique_chronology_order_values": 114,
+  "source_blob_match": true,
+  "independent_publisher_download": false,
+  "versewise_text_comparison": false,
+  "notes": "Checks executed on connector-returned UTF-8 strings. Raw blob identities matched source. Verse counts and offsets do not establish textual correctness."
+}

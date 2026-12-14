@@ -1,1 +1,8 @@
 dataset_id,source_name,source_url,version,license_status,acquired_at,sha256,status
+tanzil-uthmani-1.1,Tanzil Quran Text,https://tanzil.net/download/,1.1,CC BY 3.0 plus verbatim-only terms,2026-12-14,ac0724796cbbda0f4801470fbbd11d0f3c5802067bae0493466d0128b0c667af,acquired_mirror_checksum_matched
+tanzil-metadata-1.0,Tanzil Quran Metadata,https://tanzil.net/docs/quran_metadata,1.0,CC BY per XML header,2026-12-14,8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a,acquired_mirror_checksum_matched
+tanzil-simple-clean,Tanzil Quran Text,https://tanzil.net/download/,1.1,verbatim-only terms,, ,pending_acquisition
+qac-morph-0.4,Quranic Arabic Corpus,https://corpus.quran.com/download/default.jsp,0.4,GPL plus embedded verbatim-only terms,,,pending_acquisition
+masaq-v6,MASAQ,https://doi.org/10.17632/9yvrzxktmr.6,6,CC BY 3.0 per publication; check individual files,,,pending_acquisition
+cc-tei,Corpus Coranicum,https://github.com/telota/corpus-coranicum-tei,,check per dataset and images,,,pending_acquisition
+openiti-primary,OpenITI,https://zenodo.org/records/18613982,2025-1-9,CC BY-NC-SA 4.0,,,pending_selection

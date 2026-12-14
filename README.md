@@ -19,7 +19,7 @@ An independent, reproducible research infrastructure for studying the Quran as a
 4. Specify the research question and protocol before confirmatory testing; label exploratory findings separately.
 5. Run quality checks, document methods and archive results, including null findings.
 
-Status: v0.5.0, extended data foundation (partial). Integrated verse-level index, two chronology schemes, complete QAC and Corpus Coranicum variants are available. Additional historical and poetry pilot files are archived. MASAQ, remaining TEI modules, full exegesis and a representative comparison corpus remain pending. No studies registered or hypotheses tested.
+Status: v0.6.0, extended data foundation (partial). Integrated verse-level index and QAC independently rechecked (6,236 rows, zero mismatches). Initial variant catalogue coverage mapped to verse IDs; 10 items without valid references remain unresolved. MASAQ, remaining TEI modules, full exegesis and representative comparison corpus remain pending. No studies registered or hypotheses tested.
 
 See [Data Foundation](docs/DATA_FOUNDATION.md), [Provenance](data/metadata/PROVENANCE.md) and [Source Catalog](data/metadata/source_catalog.csv).
 
@@ -28,3 +28,5 @@ See [extended status](data/metadata/foundation_status.json) and [acquisition reg
 Reconstruct the archived datasets offline with `python tools/reassemble_archives.py`, then run `python tools/validate_extended.py`.
 
 See [integrated foundation](docs/INTEGRATED_FOUNDATION.md), [pinned external sources](data/metadata/pinned_external_sources.json), and [dashboard HTML](dashboard/index.html).
+
+See [QAC audit](data/metadata/qac_integrated_readback_qc.json) and [variant mapping audit](data/metadata/cc_variant_mapping_qc.json).

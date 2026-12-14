@@ -12,3 +12,8 @@ noldeke-palmer-1880,Palmer introduction,https://en.wikisource.org/wiki/The_Qur%2
 early-arabic-poetry,OpenITI derived Early Arabic Poetry,https://doi.org/10.5281/zenodo.17076917,2025,review archive license,,,pending_acquisition
 
 cc-tei-variants,Corpus Coranicum variant module,https://github.com/telota/corpus-coranicum-tei,2024,CC BY-SA 4.0,2026-12-14,,committed_fragmented_readback_verified
+cc-concordance-103,Corpus Coranicum concordance,https://github.com/telota/corpus-coranicum-tei,2024,CC BY-SA 4.0,2026-12-14,,pilot_committed_blob_verified
+cc-intertext-categories,Corpus Coranicum intertext taxonomy,https://github.com/telota/corpus-coranicum-tei,2024,CC BY-SA 4.0,2026-12-14,,pilot_committed_blob_verified
+openiti-hassan-pilot,OpenITI Hassan ibn Thabit,https://github.com/OpenITI/0075AH,JK007534-ara1,CC BY-NC-SA 4.0,2026-12-14,,pilot_committed_blob_verified
+openiti-tabari,OpenITI Tabari,https://github.com/OpenITI/0325AH,JK000164-ara1,CC BY-NC-SA 4.0,,,header_verified_only
+openiti-bukhari,OpenITI Bukhari,https://github.com/OpenITI/0275AH,JK000110-ara1,CC BY-NC-SA 4.0,,,header_verified_only

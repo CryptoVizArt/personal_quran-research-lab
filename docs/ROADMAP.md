@@ -26,3 +26,11 @@
 - [ ] Validate TEI against project schema and map readings to stable verse IDs.
 - [ ] Acquire remaining TEI modules (manuscripts, commentary, concordance, intertexts, Cairo edition).
 - [ ] Acquire MASAQ, OpenITI exegesis and comparison corpora under their respective terms.
+
+## v0.5.0 checkpoint
+- [x] Publish and readback-check integrated 6,236-verse index.
+- [x] Add historical pilot XML and one early Arabic poetry edition with exact upstream identifiers.
+- [x] Pin Tabari and Bukhari editions, and document MASAQ v6 access.
+- [x] Add static dashboard HTML and offline integration script.
+- [ ] Acquire full MASAQ, TEI modules and exegesis; broaden comparative corpus.
+- [ ] Execute Python pipeline on a checkout, validate XML against schema and publisher snapshots, verify dashboard deployment.

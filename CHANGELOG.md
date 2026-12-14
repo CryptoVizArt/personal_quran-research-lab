@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — v0.4.0
+- Resolved QAC upload blocker with 17 transport fragments; read back and compared complete reconstruction to upstream exactly.
+- Archived Corpus Coranicum variant module (allvariants, reader, sources), 29 fragments. Read back and verified every fragment against the corresponding source content.
+- Added offline reconstruction with Git blob SHA-1 verification and XML well-formedness check. Python execution on checkout and TEI schema validation remain pending.
+
 ## 2026-12-14 — v0.3.0
 - Added verbatim numbered Tanzil Simple Clean 1.0.2; all 6,236 ordered verse IDs match the existing index.
 - Added 114-surah Nöldeke chronology as reported by Palmer (1880).

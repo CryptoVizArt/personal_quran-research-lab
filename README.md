@@ -19,8 +19,10 @@ An independent, reproducible research infrastructure for studying the Quran as a
 4. Specify the research question and protocol before confirmatory testing; label exploratory findings separately.
 5. Run quality checks, document methods and archive results, including null findings.
 
-Status: v0.3.0, extended data foundation (partial). Two Tanzil spelling editions and verse indexing are committed; two source-specific chapter chronologies are available. QAC morphology was retrieved and checked but its full file could not be transferred to GitHub. MASAQ, TEI, exegesis and comparative corpora are registered, not yet acquired. No studies registered or hypotheses tested.
+Status: v0.4.0, extended data foundation (partial). Two Tanzil editions, two source-specific chapter chronologies, complete QAC morphology and Corpus Coranicum's variant module are committed. Transport fragments were read back and compared exactly with upstream files. MASAQ, remaining TEI modules, exegesis and comparison corpora are pending. No studies registered or hypotheses tested.
 
 See [Data Foundation](docs/DATA_FOUNDATION.md), [Provenance](data/metadata/PROVENANCE.md) and [Source Catalog](data/metadata/source_catalog.csv).
 
 See [extended status](data/metadata/foundation_status.json) and [acquisition register](data/metadata/acquisition_plan.md).
+
+Reconstruct the archived datasets offline with `python tools/reassemble_archives.py`, then run `python tools/validate_extended.py`.

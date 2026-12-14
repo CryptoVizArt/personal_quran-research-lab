@@ -3,10 +3,12 @@ tanzil-uthmani-1.1,Tanzil Quran Text,https://tanzil.net/download/,1.1,CC BY 3.0 
 tanzil-metadata-1.0,Tanzil Quran Metadata,https://tanzil.net/docs/quran_metadata,1.0,CC BY per XML header,2026-12-14,8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a,acquired_mirror_checksum_matched
 tanzil-simple-clean,Tanzil Quran Text,https://tanzil.net/download/,1.1,verbatim-only terms,,,pending_acquisition
 tanzil-simple-clean-1.0.2,Tanzil Quran Text,https://github.com/quran2019/Quran19/blob/master/quran-simple-clean.txt,1.0.2,CC BY 3.0 plus verbatim-only terms,2026-12-14,,committed_mirror_blob_verified
-qac-morph-0.4,Quranic Arabic Corpus,https://corpus.quran.com/download/default.jsp,0.4,GPL plus embedded verbatim-only terms,2026-12-14,,retrieved_qc_passed_upload_failed
+qac-morph-0.4,Quranic Arabic Corpus,https://corpus.quran.com/download/default.jsp,0.4,GPL plus embedded verbatim-only terms,2026-12-14,,committed_fragmented_readback_verified
 masaq-v6,MASAQ,https://doi.org/10.17632/9yvrzxktmr.6,6,CC BY-NC 3.0 per dataset landing page,,,pending_acquisition
 cc-tei,Corpus Coranicum,https://github.com/telota/corpus-coranicum-tei,2024,CC BY-SA 4.0 for TEI; check linked image rights,,,pending_acquisition
 openiti-primary,OpenITI,https://zenodo.org/records/18613982,2025-1-9,CC BY-NC-SA 4.0,,,pending_selection
 
 noldeke-palmer-1880,Palmer introduction,https://en.wikisource.org/wiki/The_Qur%27an_(Palmer)/Introduction,1880,public domain,2026-12-14,,committed_transcribed_chronology
 early-arabic-poetry,OpenITI derived Early Arabic Poetry,https://doi.org/10.5281/zenodo.17076917,2025,review archive license,,,pending_acquisition
+
+cc-tei-variants,Corpus Coranicum variant module,https://github.com/telota/corpus-coranicum-tei,2024,CC BY-SA 4.0,2026-12-14,,committed_fragmented_readback_verified

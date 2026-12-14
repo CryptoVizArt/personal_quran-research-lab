@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "date": "2026-12-14",
   "text": {
     "uthmani": {
@@ -22,7 +22,7 @@
   },
   "linguistics": {
     "qac": {
-      "status": "retrieved_and_qc_passed_remote_copy_not_committed",
+      "status": "committed_in_17_parts_readback_matches_source",
       "version": "0.4",
       "git_blob_sha": "b91cec6e95d5e0306550b4aedacc7380dc71152a",
       "segment_records": 128219,
@@ -33,7 +33,8 @@
       "extra_verse_ids": [],
       "stem_segments": 77915,
       "root_annotated_segments": 49968,
-      "lemma_annotated_segments": 74608
+      "lemma_annotated_segments": 74608,
+      "manifest": "data/raw/qac/manifest.json"
     },
     "masaq": {
       "status": "source_verified_download_pending",
@@ -57,8 +58,12 @@
       "uncertainty": "historical reconstruction, not verse chronology"
     },
     "corpus_coranicum": {
-      "status": "source_verified_download_pending",
-      "license": "CC BY-SA 4.0"
+      "status": "variant_module_committed_readback_matches_source_other_modules_pending",
+      "license": "CC BY-SA 4.0",
+      "files": 3,
+      "parts": 29,
+      "manifest": "data/raw/corpus_coranicum/variants/manifest.json",
+      "xml_schema_validation": false
     }
   },
   "exegesis": {

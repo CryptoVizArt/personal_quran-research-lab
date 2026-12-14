@@ -15,3 +15,6 @@
 
 ## Gate
 Core text and verse indexing are usable for exploratory work. Full data foundation remains incomplete: direct publisher verification, modern Simple Clean 1.1, complete QAC local archive, MASAQ, TEI, exegetical and comparison datasets still require acquisition or validation. No hypotheses registered or tested.
+
+## v0.4.0 superseding update
+QAC is now committed in 17 lossless fragments; full readback reconstructed exactly the upstream connector-returned content. Corpus Coranicum's three variant XML files are committed in 29 fragments; every fragment was read back and compared to its source slice. Use `python tools/reassemble_archives.py` to verify hashes and reconstruct complete files locally; no network needed. Remaining TEI modules, MASAQ and OpenITI datasets are still pending. This update supersedes earlier QAC upload-failed statements.

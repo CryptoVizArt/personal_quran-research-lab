@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 — v0.5.0
+- Joined all 6,236 verse IDs to both chapter chronology schemes and QAC coverage counts; readback checked all totals.
+- Archived a concordance sample, intertext categories and one early Arabic poetry edition; source blob identities verified.
+- Pinned external source revisions for full TEI, Tabari and Bukhari, and verified official MASAQ v6 metadata. Full bytes of these pending sources not acquired.
+- Added repeatable integration and external acquisition utilities and static data status dashboard. Local script execution, schema and publisher verification remain open.
+
 ## 2026-12-14 — v0.4.0
 - Resolved QAC upload blocker with 17 transport fragments; read back and compared complete reconstruction to upstream exactly.
 - Archived Corpus Coranicum variant module (allvariants, reader, sources), 29 fragments. Read back and verified every fragment against the corresponding source content.

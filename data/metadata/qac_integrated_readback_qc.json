@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-14",
+  "method": "Read all committed QAC fragments via GitHub connector; check blob IDs, reconstruct logical records, independently recompute and compare every integrated CSV row",
+  "part_count": 17,
+  "part_blob_mismatches": [],
+  "segment_ids": 128219,
+  "duplicate_segments": 0,
+  "verse_ids": 6236,
+  "index_rows": 6236,
+  "index_unique_ids": 6236,
+  "verse_count_mismatches": 0,
+  "all_verse_ids_match": true,
+  "pass": true
+}

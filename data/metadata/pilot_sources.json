@@ -1,0 +1,35 @@
+[
+  {
+    "repo": "telota/corpus-coranicum-tei",
+    "ref": "57cb2b7be321ecfba100cb5f7988974f47864a14",
+    "path": "data/quran_concordance/sura103.xml",
+    "dest": "data/raw/corpus_coranicum/pilot/concordance-sura103.xml",
+    "sha": "f82deb37df3f96db137a972b8a470cf32840ba4b",
+    "chars": 42289,
+    "readback_match": true,
+    "commit": "01b4a0cc04bf4eeaff2139da1866532b9a4c87b0",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "repo": "telota/corpus-coranicum-tei",
+    "ref": "57cb2b7be321ecfba100cb5f7988974f47864a14",
+    "path": "data/quran_intertexts/categories.xml",
+    "dest": "data/raw/corpus_coranicum/pilot/intertext-categories.xml",
+    "sha": "fb930c71cf3e925ff12153a5664b8c17266ac396",
+    "chars": 17632,
+    "readback_match": true,
+    "commit": "c865402294bb51ec520fe7f451ad8e87d2c7de70",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "repo": "OpenITI/0075AH",
+    "ref": "ba810c555e6ff6fe44ebaa5534e72379eaf9bc40",
+    "path": "data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.JK007534-ara1",
+    "dest": "data/reference_corpora/pilot/0054HassanIbnThabit.Diwan.JK007534-ara1.txt",
+    "sha": "7a7230c167ed12df5fab80bea5605d73f7763836",
+    "chars": 131227,
+    "readback_match": true,
+    "commit": "e3c4e1b25010f8bab3b6c2076b15f04517475f8f",
+    "license": "CC BY-NC-SA 4.0"
+  }
+]

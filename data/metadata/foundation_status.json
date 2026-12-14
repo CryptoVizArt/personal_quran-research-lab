@@ -1,0 +1,71 @@
+{
+  "version": "0.3.0",
+  "date": "2026-12-14",
+  "text": {
+    "uthmani": {
+      "status": "committed",
+      "version": "1.1",
+      "verse_records": 6236
+    },
+    "simple_clean": {
+      "status": "committed",
+      "version": "1.0.2",
+      "source_mirrors": [
+        "https://github.com/quran2019/Quran19/blob/master/quran-simple-clean.txt",
+        "https://github.com/lafzi/quran_fts/blob/master/data/quran-simple-clean.txt"
+      ],
+      "git_blob_sha": "7669a9c467d3c50f2f39ad4acb5eedc4ff665bdd",
+      "numbered_records": 6236,
+      "ordered_verse_ids_match": true,
+      "publisher_bytes_independently_verified": false
+    }
+  },
+  "linguistics": {
+    "qac": {
+      "status": "retrieved_and_qc_passed_remote_copy_not_committed",
+      "version": "0.4",
+      "git_blob_sha": "b91cec6e95d5e0306550b4aedacc7380dc71152a",
+      "segment_records": 128219,
+      "unique_word_ids": 77429,
+      "unique_verse_ids": 6236,
+      "duplicate_segment_ids": 0,
+      "missing_verse_ids": [],
+      "extra_verse_ids": [],
+      "stem_segments": 77915,
+      "root_annotated_segments": 49968,
+      "lemma_annotated_segments": 74608
+    },
+    "masaq": {
+      "status": "source_verified_download_pending",
+      "doi": "10.17632/9yvrzxktmr.6",
+      "license": "CC BY-NC 3.0"
+    }
+  },
+  "historical": {
+    "traditional_surah_order": "committed",
+    "noldeke_palmer_1880": {
+      "status": "committed",
+      "surahs": 114,
+      "period_counts": [
+        48,
+        21,
+        21,
+        24
+      ],
+      "source": "https://en.wikisource.org/wiki/The_Qur%27an_(Palmer)/Introduction",
+      "granularity": "surah",
+      "uncertainty": "historical reconstruction, not verse chronology"
+    },
+    "corpus_coranicum": {
+      "status": "source_verified_download_pending",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "exegesis": {
+    "status": "source_registry_only"
+  },
+  "comparative": {
+    "status": "source_registry_only"
+  },
+  "study_count": 0
+}

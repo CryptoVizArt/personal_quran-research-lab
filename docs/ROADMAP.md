@@ -34,3 +34,10 @@
 - [x] Add static dashboard HTML and offline integration script.
 - [ ] Acquire full MASAQ, TEI modules and exegesis; broaden comparative corpus.
 - [ ] Execute Python pipeline on a checkout, validate XML against schema and publisher snapshots, verify dashboard deployment.
+
+## v0.6.0 checkpoint
+- [x] Independently recompute all QAC integrated coverage counts from committed fragments.
+- [x] Map variant catalogue coverage to stable verse IDs and readback-check the resulting CSV.
+- [ ] Resolve unmapped/invalid variant references and validate full TEI schema.
+- [ ] Acquire and validate MASAQ, full TEI, exegesis and representative comparison sources.
+- [ ] Run offline Python scripts on a real checkout and confirm dashboard deployment.
